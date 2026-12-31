@@ -15,7 +15,7 @@ public record TimeSlot(LocalTime start, LocalTime end) {
     }
 
     public Duration duration() {
-        Duration sameDay = Duration.between(start, end);
-        return endsNextDay() ? sameDay.plusDays(1) : sameDay;
+        Duration difference = Duration.between(start, end);
+        return endsNextDay() ? difference.plusDays(1) : difference;
     }
 }
