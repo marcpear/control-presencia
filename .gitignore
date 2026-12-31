@@ -1,0 +1,32 @@
+### Resultados de compilación ###
+target/
+build/
+bin/
+/out/
+*.class
+*.jar
+*.war
+*.zip
+*.exe
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.iws
+*.ipr
+
+### Base de datos local ###
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+### Credenciales locales ###
+.env
+
+### Sistema operativo ###
+.DS_Store
+Thumbs.db
+
+### Notas personales ###
+diario_desarrollo.txt
